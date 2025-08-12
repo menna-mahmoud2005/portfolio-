@@ -1,0 +1,27 @@
+.m{
+    display: inline-block;
+    background-color: rgb(219, 200, 219);
+    margin: 100px;
+    padding: 30px;
+    gap: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+body{
+    background-color:rgb(157, 169, 175);
+    display: flex;
+    padding: 10px;
+    width: 80%;
+}
+.m2{
+  position: relative; 
+  top: 60px; 
+}
+.m input{
+    border: none;
+    outline: none;
+    padding: 5px 10px;
+    width: 200px;
+    flex-grow: 1;
+
+} 
